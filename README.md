@@ -15,7 +15,6 @@ It replaces sequential, paper-based campus loops—10-department No-Dues clearan
 
 ## Table of Contents
 - [Key Features](#key-features)
-- [My role and contribution](#my-role-and-contribution)
 - [System Architecture](#system-architecture)
 - [Mathematical Clearance Latency Model](#mathematical-clearance-latency-model)
 - [Four-Tier Security Model](#four-tier-security-model)
@@ -37,13 +36,6 @@ It replaces sequential, paper-based campus loops—10-department No-Dues clearan
 - **Certificate Management & Batch PDF Bundling:** Students request institutional certificates with custom templates. Admins filter student records to compile merged A4 PDF bundles (`pdf-lib`) stamped with a public QR verification cover (`/verify/<bundleId>`).
 
 ---
-
-## My Role and Contribution
-  - My primary role in StudentDesk focused on problem identification, data collection, and overall project management.
-  - Problem Identification: Identified the real-world challenges in the existing paper-based student administration and scholarship processes.
-  - Data Collection: Managed the collection and organization of relevant student and departmental data.
-  - Project Management: Handled overall project planning, coordination, and management.
-  - Requirement Analysis: Collaboratively worked with the team to define project requirements, features, and workflows.
 
 ## System Architecture
 
